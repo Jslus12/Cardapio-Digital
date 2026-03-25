@@ -6,7 +6,7 @@ body{
 }
 
 header{
-    background-color: #ff9800;
+    background-color: #0de114;
     color: #fff;
     text-align: center;
     padding: 1rem 0;
@@ -40,16 +40,16 @@ header{
         margin-bottom: 1rem;
     }
     nav a{
-        color: #333;
+        color: #ffffff;
         text-decoration: none;
         margin: 0.1rem;
         padding: 0.5rem 1rem;
         border-radius: 4px;
-        background-color: #ffca28;
+        background-color: #0b4a00;
     }
 
     nav a:hover{
-        background-color: #ffeb3b;
+        background-color: #7ff767;
     }
 
     main{
@@ -81,14 +81,14 @@ header{
 
     .preco{
         font-weight: bold;
-        color: #ff9800;
+        color:  #038207 ;
         margin-bottom: 1rem;
 
 
     }
 
-    .adicionar{
-        background-color: #0de114;
+    .Adicionar{
+        background-color:#0de114;
         color: #fff;
         border: none;
         padding: 0.5rem 1rem;
@@ -96,7 +96,7 @@ header{
         cursor: pointer;
     }
 
-    #pedido{
+    #Pedidos{
          background-color: #e8fde9;
          padding: 1rem;
         border-radius: 8px;
@@ -108,16 +108,45 @@ header{
         padding: 0;
     }
 
-    #finalizar-pedido{
-        background-color: #ff9800;
+    #Finalizar-pedido{
+        background-color: #0de114;
         border: none;
         color: #333;
         padding: 0.5rem 1rem;
         border-radius: 4px;
         cursor: pointer;
     }
-    #contato{
+    #Contatos{
         text-align: center;
         margin-top: 2rem;
     }
 
+    .redes-sociais a{
+        background-color: #0de114;
+        color:#333;
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        text-decoration: none;
+        margin: 0.5rem;
+    }
+
+    footer{
+        text-align: center;
+        padding: 1rem;
+        background-color: #333;
+        color:#fff;
+    }
+
+@media (min-width: 768px){
+
+    main{
+        width: 60%;
+    }
+
+    .Categoria{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1rem;
+    }
+}
